@@ -4,8 +4,8 @@ This repository contains scripts used for structure preparation and molecular dy
 
 The scripts were developed for the study:
 
-**S-Alkyl-Phosphorothioate Modifications in DNA Nanotechnology: Thermal Stability, Stereochemistry and Interactions with Lipids**
-
+**S-Alkyl-Phosphorothioate Modifications in DNA Nanotechnology: Thermal Stability, Stereochemistry and Interactions with Lipids**   doi: https://doi.org/10.1101/2025.09.30.679560
+**DNA Double-decker Ring Scaffolded Nanodisc for Self-assembly of Membrane Protein into Lipid Bilayer**  doi: https://doi.org/10.64898/2026.05.19.726119
 ---
 
 ## Repository structure
