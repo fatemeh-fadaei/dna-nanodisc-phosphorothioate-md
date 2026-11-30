@@ -21,3 +21,5 @@ Outputs XVG files for subsequent analysis.
 Reads gmx pairdist (`.xvg`) files for multiple alkyl-chain carbon atoms,
 computes the mean minimum distance to lipid tails, and compares S and R
 enantiomers. Generates a smoothed time-series plot suitable for publication.
+* [show_heptyl_Rp_Sp_7_9.pml](show_heptyl_Rp_Sp_7_9.pml)
+This shows the heptyl chains and P=O bonds as sticks for residue 7 (Sₚ) and residue 9 (Rₚ).
