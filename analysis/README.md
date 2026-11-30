@@ -23,3 +23,10 @@ computes the mean minimum distance to lipid tails, and compares S and R
 enantiomers. Generates a smoothed time-series plot suitable for publication.
 * [show_heptyl_Rp_Sp_7_9.pml](show_heptyl_Rp_Sp_7_9.pml)
 This shows the heptyl chains and P=O bonds as sticks for residue 7 (Sₚ) and residue 9 (Rₚ).
+
+CGenFF uses `OG2P1` for the terminal P=O oxygen in trimethyl phosphate
+(`SM158`, `O=P(OCH3)3`). The phosphorus is `PG0`, and the three ester
+oxygens are `OG303`.
+In our heptyl-modified DNA, the terminal oxygen is `O2P` in the HF
+variants and `O1P` in the HS variants. It is typed `OG2P1` in both.
+[Reference: CGenFF topology file (search for `SM158`)](https://www.charmm-gui.org/?doc=open_toppar&filename=top_all36_cgenff.rtf)
