@@ -1,1 +1,4 @@
+## Phosphorus stereochemistry
 
+1. The `.gro` snapshot was opened in PyMOL. Each modified nucleotide was exported as a separate `.mol2` file, together with the neighboring backbone atoms needed to preserve the phosphate linkage.
+2. The `.mol2` files were placed in the `mol2/` folder and analyzed with `find_chirality_new.ipynb`. The notebook uses RDKit to assign the R or S configuration at phosphorus from the 3D structure.
