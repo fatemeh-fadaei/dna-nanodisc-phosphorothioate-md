@@ -30,3 +30,7 @@ oxygens are `OG303`.
 In our heptyl-modified DNA, the terminal oxygen is `O2P` in the HF
 variants and `O1P` in the HS variants. It is typed `OG2P1` in both.
 [Reference: CGenFF topology file (search for `SM158`)](https://www.charmm-gui.org/?doc=open_toppar&filename=top_all36_cgenff.rtf)
+
+
+* [remove_clashing_lipids_mdanalysis.ipynb](remove_clashing_lipids_mdanalysis.ipynb)
+  The script uses MDAnalysis to remove entire DMPC or DMTAP molecules if any of their atoms is less than 2.3 Å from a DNA base or sugar-ring atom.
